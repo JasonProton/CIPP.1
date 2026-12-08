@@ -66,12 +66,14 @@ export const CippSettingsSideBar = (props) => {
 
       // Table Filter Preferences
       persistFilters: formValues.persistFilters,
+      showTenantNames: formValues.showTenantNames,
 
       // Navigation Settings
       bookmarkSidebar: formValues.bookmarkSidebar,
       bookmarkPopover: formValues.bookmarkPopover,
       bookmarkReorderMode: formValues.bookmarkReorderMode,
       compactNav: formValues.compactNav,
+      showRecentTenants: formValues.showRecentTenants,
 
       // Portal Links Configuration
       portalLinks: {
@@ -86,12 +88,15 @@ export const CippSettingsSideBar = (props) => {
         Compliance_Portal: formValues.portalLinks?.Compliance_Portal,
         Power_Platform_Portal: formValues.portalLinks?.Power_Platform_Portal,
         Power_BI_Portal: formValues.portalLinks?.Power_BI_Portal,
+        Login_Hint: formValues.portalLinks?.Login_Hint,
       },
 
       // Offboarding Defaults
       offboardingDefaults: {
         ConvertToShared: formValues.offboardingDefaults?.ConvertToShared,
         RemoveGroups: formValues.offboardingDefaults?.RemoveGroups,
+        RemoveGroupOwnership: formValues.offboardingDefaults?.RemoveGroupOwnership,
+        RemoveRoles: formValues.offboardingDefaults?.RemoveRoles,
         HideFromGAL: formValues.offboardingDefaults?.HideFromGAL,
         RemoveLicenses: formValues.offboardingDefaults?.RemoveLicenses,
         removeCalendarInvites: formValues.offboardingDefaults?.removeCalendarInvites,
